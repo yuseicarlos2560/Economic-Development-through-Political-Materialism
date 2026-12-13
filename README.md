@@ -192,7 +192,7 @@ When changing coding decisions, update the relevant case note and methods log, p
 
 The immediate work is to complete Step 4, resolve the deferred coding rulings, assemble the final panel, and only then calculate descriptive and regression results. In particular:
 
-- Post-2015 turnover entries still require verification; Archigos ends in 2015.
+- Post-2015 turnover is a sourced manual extension of Archigos: 56 event country-years, all checklist rows verified with two recorded sources.
 - Coalition data begin in 1975, and Switzerland requires separate treatment because of its collective executive.
 - North Korean outcomes rely on Maddison estimates; Cuba has indicator gaps; post-Soviet series generally begin around 1990.
 - COW alliances end in 2012 and ATOP in 2018. DOTS does not adequately observe pre-1991 CMEA trade, so historical evidence is required for those relationships.

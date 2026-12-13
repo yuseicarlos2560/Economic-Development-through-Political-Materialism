@@ -57,10 +57,11 @@ gap was found and fixed during the audit (GEO 1993, see §4).
 
 ## 5. Deferred items (unchanged, pending user ruling)
 
-All items in `docs/OPEN_ISSUES.md` remain open: conventions 1–10; E020 AZE, E059 MLT, E067 GUY
-confidence flags; MDA/UZB sub-threshold determinations; turnover checklist; screen conventions.
+All realignment items in `docs/OPEN_ISSUES.md` remain open: conventions 1–10; E020 AZE, E059 MLT, E067 GUY
+confidence flags; MDA/UZB sub-threshold determinations; screen conventions.
 Per ROADMAP these are to be resolved **before Step 6** (items 3–5 affect how evidence is counted).
-The audit did not touch any coded value.
+The audit did not touch any coded value. The turnover checklist deferred at this audit was
+subsequently completed and verified on 2026-12-13; see `docs/PHASE3_LOG.md`.
 
 ## 6. Verdict
 

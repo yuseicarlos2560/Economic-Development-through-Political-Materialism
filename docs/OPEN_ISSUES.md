@@ -123,11 +123,16 @@ live question: if you keep E020 AZE on the material record, UZB's 1999–2006
 window differs only in degree (it reversed), not in kind — are you
 comfortable that "reversal" is the discriminating criterion?
 
-**Also still open from earlier steps** (logged, not blocking): your
-verification of the 44 post-2015 turnover entries
-(`data_clean/turnover_post2015_checklist.csv`), and ratification of the
-Phase A screen conventions (security blocs = F1 not F3; EU/CMEA/EAEU
+**Also still open from earlier steps** (logged, not blocking): ratification
+of the Phase A screen conventions (security blocs = F1 not F3; EU/CMEA/EAEU
 auto-candidates; the 12pp/3yr trade-break rule).
+
+**Post-2015 turnover checklist — RESOLVED 2026-12-13.** The full 73-country
+2016–2019 record was audited against national records, contemporaneous news
+or CRS reports, and REIGN. The completed checklist has 56 event country-years
+and six explicit no-turnover determinations; every row is verified with two
+source fields. The deferred effective-leader cases are resolved and the
+builder rejects unverified or unsourced rows. See `docs/PHASE3_LOG.md`.
 
 ---
 

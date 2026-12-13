@@ -789,3 +789,54 @@ integrated permanent party organizations into the state rather than merely subsi
 candidates or campaigns. The US candidate-financing rejection is subject to exactly
 the same test. No other calibration determination changed. The calibration note and
 this log were updated; no panel or Step 1–3 coded data were touched.
+
+---
+
+## 2026-12-13 — Step 1 complete: post-2015 turnover verified and corrected
+
+**Task and coverage.** Completed the 2016–2019 extension for the full 73-country
+roster. The audit used the Archigos 4.1 codebook's effective-leader and exit-manner
+rules, national government/constitutional records, contemporaneous reporting or CRS
+country reports, and REIGN's August 2021 leader-month file as an independent
+cross-check. REIGN explicitly presents its leader series as an Archigos extension.
+The temporary audit extract was not added as a rebuild dependency.
+
+**Source register.** `data_clean/turnover_post2015_checklist.csv` now has 62 rows:
+56 event country-years across 44 countries and six explicit no-turnover
+determinations (CHE, CUB, POL, ROU, VEN, VNM). Every row has `verified=True` and
+populated `source1` and `source2` fields with named sources and URLs. The builder
+fails on unverified rows, missing basis/source fields, unknown countries, duplicate
+event country-years, and events outside 2016–2019. Merged events are labelled
+`hand_verified`.
+
+**Missing events added (16).** AUT 2016/2019; BRA 2016; GEO 2018/2019; HTI 2016;
+ISL 2016; ITA 2016; KOR 2016; LTU 2019; LVA 2016; MDA 2016/2019; MNG 2017;
+PER 2016; PRT 2016. Acting and caretaker leaders were also restored inside annual
+rows for ARM, AUT, BGR, FIN, HRV, HTI, and ISL. Multiple replacements in a year
+remain one panel event, with the sequence retained in `leader_in`.
+
+**Office-consistency corrections.** Removed CUB 2018: Díaz-Canel became state
+president, but Raúl Castro remained Communist Party first secretary and effective
+leader until 2021. Removed POL 2017 and ROU 2017/2018: the Archigos/REIGN
+presidential series continued under Duda and Iohannis, so prime-ministerial changes
+are not substituted into those series. LTU and MNG likewise retain their presidential
+series, adding Nausėda 2019 and Battulga 2017. GEO follows the post-restructuring
+prime-ministerial executive, adding Bakhtadze 2018 and Gakharia 2019. CHE remains
+zero because the Federal Council is a collective executive. VEN and VNM retain
+Maduro and Nguyễn Phú Trọng respectively.
+
+**Exit-manner corrections.** KOR 2017 is regular: Park's removal followed National
+Assembly impeachment and Constitutional Court adjudication. PER 2018 is regular:
+Kuczynski resigned and Vice President Vizcarra constitutionally succeeded him,
+matching the Archigos Nixon precedent. Post-2015 irregular events are ARM 2018
+(popular revolt), BOL 2019 (military-pressure removal), and MDA 2019 (the June
+rival-government/dual-authority phase). MDA's later November no-confidence change
+is regular but shares the annual event row.
+
+**Result and verification.** `data_clean/turnover.csv` has 916 turnover events
+across 72 countries, 131 irregular exits, 860 Archigos events, and 56 verified manual
+events. Validation confirmed 5,475 unique country-year rows, exact equality of all
+pre-2016 values with the prior output, a 56/56 key match between the checklist and
+merged manual events, no `hand_unverified` rows, three post-2015 irregular events,
+and zero CHE turnover. Step 1's checklist-verification deferral is closed; the panel
+merge remains Step 5.

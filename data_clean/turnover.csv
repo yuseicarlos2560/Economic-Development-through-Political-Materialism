@@ -73,7 +73,7 @@ ARG,2015,Mauricio Macri,0,archigos,1
 ARG,2016,,0,,0
 ARG,2017,,0,,0
 ARG,2018,,0,,0
-ARG,2019,Alberto Fernández,0,hand_unverified,1
+ARG,2019,Alberto Fernández,0,hand_verified,1
 BOL,1945,,0,,0
 BOL,1946,Guillen; Gutierrez,1,archigos,1
 BOL,1947,Herzog,0,archigos,1
@@ -148,7 +148,7 @@ BOL,2015,,0,,0
 BOL,2016,,0,,0
 BOL,2017,,0,,0
 BOL,2018,,0,,0
-BOL,2019,Jeanine Áñez,1,hand_unverified,1
+BOL,2019,Jeanine Áñez,1,hand_verified,1
 BRA,1945,Linhares,1,archigos,1
 BRA,1946,Dutra,0,archigos,1
 BRA,1947,,0,,0
@@ -220,10 +220,10 @@ BRA,2012,,0,,0
 BRA,2013,,0,,0
 BRA,2014,,0,,0
 BRA,2015,,0,,0
-BRA,2016,,0,,0
+BRA,2016,Michel Temer,0,hand_verified,1
 BRA,2017,,0,,0
 BRA,2018,,0,,0
-BRA,2019,Jair Bolsonaro,0,hand_unverified,1
+BRA,2019,Jair Bolsonaro,0,hand_verified,1
 CHL,1945,,0,,0
 CHL,1946,Duhalde Vasquez; Bielech; Duhalde Vasquez; Iribarren; Gonzalez Videla,0,archigos,1
 CHL,1947,,0,,0
@@ -297,7 +297,7 @@ CHL,2014,Michelle Bachelet,0,archigos,1
 CHL,2015,,0,,0
 CHL,2016,,0,,0
 CHL,2017,,0,,0
-CHL,2018,Sebastián Piñera,0,hand_unverified,1
+CHL,2018,Sebastián Piñera,0,hand_verified,1
 CHL,2019,,0,,0
 COL,1945,Lleras Camargo,0,archigos,1
 COL,1946,Ospina Perez,0,archigos,1
@@ -372,7 +372,7 @@ COL,2014,,0,,0
 COL,2015,,0,,0
 COL,2016,,0,,0
 COL,2017,,0,,0
-COL,2018,Iván Duque,0,hand_unverified,1
+COL,2018,Iván Duque,0,hand_verified,1
 COL,2019,,0,,0
 CRI,1945,,0,,0
 CRI,1946,,0,,0
@@ -447,7 +447,7 @@ CRI,2014,Solis Rivera,0,archigos,1
 CRI,2015,,0,,0
 CRI,2016,,0,,0
 CRI,2017,,0,,0
-CRI,2018,Carlos Alvarado,0,hand_unverified,1
+CRI,2018,Carlos Alvarado Quesada,0,hand_verified,1
 CRI,2019,,0,,0
 CUB,1945,,0,,0
 CUB,1946,,0,,0
@@ -522,7 +522,7 @@ CUB,2014,,0,,0
 CUB,2015,,0,,0
 CUB,2016,,0,,0
 CUB,2017,,0,,0
-CUB,2018,Miguel Díaz-Canel,0,hand_unverified,1
+CUB,2018,,0,,0
 CUB,2019,,0,,0
 DOM,1945,,0,,0
 DOM,1946,,0,,0
@@ -671,7 +671,7 @@ ECU,2013,,0,,0
 ECU,2014,,0,,0
 ECU,2015,,0,,0
 ECU,2016,,0,,0
-ECU,2017,Lenín Moreno,0,hand_unverified,1
+ECU,2017,Lenín Moreno,0,hand_verified,1
 ECU,2018,,0,,0
 ECU,2019,,0,,0
 SLV,1945,Castaneda Castro,0,archigos,1
@@ -748,7 +748,7 @@ SLV,2015,,0,,0
 SLV,2016,,0,,0
 SLV,2017,,0,,0
 SLV,2018,,0,,0
-SLV,2019,Nayib Bukele,0,hand_unverified,1
+SLV,2019,Nayib Bukele,0,hand_verified,1
 GTM,1945,Arevalo,0,archigos,1
 GTM,1946,,0,,0
 GTM,1947,,0,,0
@@ -820,7 +820,7 @@ GTM,2012,Perez Molina,0,archigos,1
 GTM,2013,,0,,0
 GTM,2014,,0,,0
 GTM,2015,,0,,0
-GTM,2016,Jimmy Morales,0,hand_unverified,1
+GTM,2016,Jimmy Morales,0,hand_verified,1
 GTM,2017,,0,,0
 GTM,2018,,0,,0
 GTM,2019,,0,,0
@@ -970,8 +970,8 @@ HTI,2012,,0,,0
 HTI,2013,,0,,0
 HTI,2014,,0,,0
 HTI,2015,,0,,0
-HTI,2016,,0,,0
-HTI,2017,Jovenel Moïse,0,hand_unverified,1
+HTI,2016,Evans Paul (acting); Jocelerme Privert,0,hand_verified,1
+HTI,2017,Jovenel Moïse,0,hand_verified,1
 HTI,2018,,0,,0
 HTI,2019,,0,,0
 HND,1945,,0,,0
@@ -1120,7 +1120,7 @@ JAM,2012,Simpson-Miller,0,archigos,1
 JAM,2013,,0,,0
 JAM,2014,,0,,0
 JAM,2015,,0,,0
-JAM,2016,Andrew Holness,0,hand_unverified,1
+JAM,2016,Andrew Holness,0,hand_verified,1
 JAM,2017,,0,,0
 JAM,2018,,0,,0
 JAM,2019,,0,,0
@@ -1197,7 +1197,7 @@ MEX,2014,,0,,0
 MEX,2015,,0,,0
 MEX,2016,,0,,0
 MEX,2017,,0,,0
-MEX,2018,Andrés Manuel López Obrador,0,hand_unverified,1
+MEX,2018,Andrés Manuel López Obrador,0,hand_verified,1
 MEX,2019,,0,,0
 NIC,1945,,0,,0
 NIC,1946,,0,,0
@@ -1348,7 +1348,7 @@ PAN,2015,,0,,0
 PAN,2016,,0,,0
 PAN,2017,,0,,0
 PAN,2018,,0,,0
-PAN,2019,Laurentino Cortizo,0,hand_unverified,1
+PAN,2019,Laurentino Cortizo,0,hand_verified,1
 PRY,1945,,0,,0
 PRY,1946,,0,,0
 PRY,1947,,0,,0
@@ -1422,7 +1422,7 @@ PRY,2014,,0,,0
 PRY,2015,,0,,0
 PRY,2016,,0,,0
 PRY,2017,,0,,0
-PRY,2018,Mario Abdo Benítez,0,hand_unverified,1
+PRY,2018,Mario Abdo Benítez,0,hand_verified,1
 PRY,2019,,0,,0
 PER,1945,Bustamante,0,archigos,1
 PER,1946,,0,,0
@@ -1495,9 +1495,9 @@ PER,2012,,0,,0
 PER,2013,,0,,0
 PER,2014,,0,,0
 PER,2015,,0,,0
-PER,2016,,0,,0
+PER,2016,Pedro Pablo Kuczynski,0,hand_verified,1
 PER,2017,,0,,0
-PER,2018,Martín Vizcarra,1,hand_unverified,1
+PER,2018,Martín Vizcarra,0,hand_verified,1
 PER,2019,,0,,0
 SUR,1945,,0,,0
 SUR,1946,,0,,0
@@ -1945,10 +1945,10 @@ AUT,2012,,0,,0
 AUT,2013,,0,,0
 AUT,2014,,0,,0
 AUT,2015,,0,,0
-AUT,2016,,0,,0
-AUT,2017,Sebastian Kurz,0,hand_unverified,1
+AUT,2016,Reinhold Mitterlehner (acting); Christian Kern,0,hand_verified,1
+AUT,2017,Sebastian Kurz,0,hand_verified,1
 AUT,2018,,0,,0
-AUT,2019,,0,,0
+AUT,2019,Hartwig Löger (acting); Brigitte Bierlein,0,hand_verified,1
 BEL,1945,van Acker,0,archigos,1
 BEL,1946,Spaak; van Acker; Huysman,0,archigos,1
 BEL,1947,Spaak,0,archigos,1
@@ -2023,7 +2023,7 @@ BEL,2015,,0,,0
 BEL,2016,,0,,0
 BEL,2017,,0,,0
 BEL,2018,,0,,0
-BEL,2019,Sophie Wilmès,0,hand_unverified,1
+BEL,2019,Sophie Wilmès,0,hand_verified,1
 BGR,1945,,0,,0
 BGR,1946,Georgi Dimitrov,0,archigos,1
 BGR,1947,,0,,0
@@ -2096,7 +2096,7 @@ BGR,2013,Raykov; Oresharski,0,archigos,1
 BGR,2014,Bliznashki; Boyko Borisov,0,archigos,1
 BGR,2015,,0,,0
 BGR,2016,,0,,0
-BGR,2017,Boyko Borisov,0,hand_unverified,1
+BGR,2017,Ognyan Gerdzhikov; Boyko Borissov,0,hand_verified,1
 BGR,2018,,0,,0
 BGR,2019,,0,,0
 HRV,1945,,0,,0
@@ -2170,7 +2170,7 @@ HRV,2012,,0,,0
 HRV,2013,,0,,0
 HRV,2014,,0,,0
 HRV,2015,Kolinda Grabar-Kitarovic,0,archigos,1
-HRV,2016,Andrej Plenković,0,hand_unverified,1
+HRV,2016,Tihomir Orešković; Andrej Plenković,0,hand_verified,1
 HRV,2017,,0,,0
 HRV,2018,,0,,0
 HRV,2019,,0,,0
@@ -2321,7 +2321,7 @@ CZE,2013,Rusnok,0,archigos,1
 CZE,2014,Sobotka,0,archigos,1
 CZE,2015,,0,,0
 CZE,2016,,0,,0
-CZE,2017,Andrej Babiš,0,hand_unverified,1
+CZE,2017,Andrej Babiš,0,hand_verified,1
 CZE,2018,,0,,0
 CZE,2019,,0,,0
 DNK,1945,Buhl; Kristensen,1,archigos,1
@@ -2398,7 +2398,7 @@ DNK,2015,Lars Løkke Rasmussen,0,archigos,1
 DNK,2016,,0,,0
 DNK,2017,,0,,0
 DNK,2018,,0,,0
-DNK,2019,Mette Frederiksen,0,hand_unverified,1
+DNK,2019,Mette Frederiksen,0,hand_verified,1
 FIN,1945,,0,,0
 FIN,1946,Paasikivi,0,archigos,1
 FIN,1947,,0,,0
@@ -2473,7 +2473,7 @@ FIN,2015,,0,,0
 FIN,2016,,0,,0
 FIN,2017,,0,,0
 FIN,2018,,0,,0
-FIN,2019,Antti Rinne,0,hand_unverified,1
+FIN,2019,Antti Rinne; Sanna Marin,0,hand_verified,1
 FRA,1945,,0,,0
 FRA,1946,Gouin; Bidault; Blum,0,archigos,1
 FRA,1947,Ramadier; Schuman,0,archigos,1
@@ -2546,7 +2546,7 @@ FRA,2013,,0,,0
 FRA,2014,,0,,0
 FRA,2015,,0,,0
 FRA,2016,,0,,0
-FRA,2017,Emmanuel Macron,0,hand_unverified,1
+FRA,2017,Emmanuel Macron,0,hand_verified,1
 FRA,2018,,0,,0
 FRA,2019,,0,,0
 DEU,1945,,0,,0
@@ -2698,7 +2698,7 @@ GRC,2015,Alexis Tsipras,0,archigos,1
 GRC,2016,,0,,0
 GRC,2017,,0,,0
 GRC,2018,,0,,0
-GRC,2019,Kyriakos Mitsotakis,0,hand_unverified,1
+GRC,2019,Kyriakos Mitsotakis,0,hand_verified,1
 HUN,1945,Rakoski,1,archigos,1
 HUN,1946,,0,,0
 HUN,1947,,0,,0
@@ -2845,8 +2845,8 @@ ISL,2012,,0,,0
 ISL,2013,Gunnlaugsson,0,archigos,1
 ISL,2014,,0,,0
 ISL,2015,,0,,0
-ISL,2016,,0,,0
-ISL,2017,Katrín Jakobsdóttir,0,hand_unverified,1
+ISL,2016,Sigurður Ingi Jóhannsson,0,hand_verified,1
+ISL,2017,Bjarni Benediktsson; Katrín Jakobsdóttir,0,hand_verified,1
 ISL,2018,,0,,0
 ISL,2019,,0,,0
 IRL,1945,,0,,0
@@ -2921,7 +2921,7 @@ IRL,2013,,0,,0
 IRL,2014,,0,,0
 IRL,2015,,0,,0
 IRL,2016,,0,,0
-IRL,2017,Leo Varadkar,0,hand_unverified,1
+IRL,2017,Leo Varadkar,0,hand_verified,1
 IRL,2018,,0,,0
 IRL,2019,,0,,0
 ITA,1945,Parri; de Gasperi,0,archigos,1
@@ -2995,9 +2995,9 @@ ITA,2012,,0,,0
 ITA,2013,Letta,0,archigos,1
 ITA,2014,Renzi,0,archigos,1
 ITA,2015,,0,,0
-ITA,2016,,0,,0
+ITA,2016,Paolo Gentiloni,0,hand_verified,1
 ITA,2017,,0,,0
-ITA,2018,Giuseppe Conte,0,hand_unverified,1
+ITA,2018,Giuseppe Conte,0,hand_verified,1
 ITA,2019,,0,,0
 LUX,1945,Dupong,1,archigos,1
 LUX,1946,,0,,0
@@ -3371,7 +3371,7 @@ POL,2013,,0,,0
 POL,2014,,0,,0
 POL,2015,,0,,0
 POL,2016,,0,,0
-POL,2017,Mateusz Morawiecki,0,hand_unverified,1
+POL,2017,,0,,0
 POL,2018,,0,,0
 POL,2019,,0,,0
 PRT,1945,,0,,0
@@ -3445,7 +3445,7 @@ PRT,2012,,0,,0
 PRT,2013,,0,,0
 PRT,2014,,0,,0
 PRT,2015,,0,,0
-PRT,2016,,0,,0
+PRT,2016,Marcelo Rebelo de Sousa,0,hand_verified,1
 PRT,2017,,0,,0
 PRT,2018,,0,,0
 PRT,2019,,0,,0
@@ -3521,8 +3521,8 @@ ROU,2013,,0,,0
 ROU,2014,,0,,0
 ROU,2015,,0,,0
 ROU,2016,,0,,0
-ROU,2017,Mihai Tudose,0,hand_unverified,1
-ROU,2018,Viorica Dăncilă,0,hand_unverified,1
+ROU,2017,,0,,0
+ROU,2018,,0,,0
 ROU,2019,,0,,0
 SVK,1945,,0,,0
 SVK,1946,,0,,0
@@ -3597,7 +3597,7 @@ SVK,2014,,0,,0
 SVK,2015,,0,,0
 SVK,2016,,0,,0
 SVK,2017,,0,,0
-SVK,2018,Peter Pellegrini,0,hand_unverified,1
+SVK,2018,Peter Pellegrini,0,hand_verified,1
 SVK,2019,,0,,0
 SVN,1945,,0,,0
 SVN,1946,,0,,0
@@ -3672,7 +3672,7 @@ SVN,2014,Cerar,0,archigos,1
 SVN,2015,,0,,0
 SVN,2016,,0,,0
 SVN,2017,,0,,0
-SVN,2018,Marjan Šarec,0,hand_unverified,1
+SVN,2018,Marjan Šarec,0,hand_verified,1
 SVN,2019,,0,,0
 ESP,1945,,0,,0
 ESP,1946,,0,,0
@@ -3747,7 +3747,7 @@ ESP,2014,,0,,0
 ESP,2015,,0,,0
 ESP,2016,,0,,0
 ESP,2017,,0,,0
-ESP,2018,Pedro Sánchez,0,hand_unverified,1
+ESP,2018,Pedro Sánchez,0,hand_verified,1
 ESP,2019,,0,,0
 SWE,1945,,0,,0
 SWE,1946,Erlander,0,archigos,1
@@ -3970,10 +3970,10 @@ GBR,2012,,0,,0
 GBR,2013,,0,,0
 GBR,2014,,0,,0
 GBR,2015,,0,,0
-GBR,2016,Theresa May,0,hand_unverified,1
+GBR,2016,Theresa May,0,hand_verified,1
 GBR,2017,,0,,0
 GBR,2018,,0,,0
-GBR,2019,Boris Johnson,0,hand_unverified,1
+GBR,2019,Boris Johnson,0,hand_verified,1
 RUS,1945,,0,,0
 RUS,1946,,0,,0
 RUS,1947,,0,,0
@@ -4123,7 +4123,7 @@ UKR,2015,,0,,0
 UKR,2016,,0,,0
 UKR,2017,,0,,0
 UKR,2018,,0,,0
-UKR,2019,Volodymyr Zelensky,0,hand_unverified,1
+UKR,2019,Volodymyr Zelenskyy,0,hand_verified,1
 BLR,1945,,0,,0
 BLR,1946,,0,,0
 BLR,1947,,0,,0
@@ -4270,7 +4270,7 @@ EST,2012,,0,,0
 EST,2013,,0,,0
 EST,2014,Roivas,0,archigos,1
 EST,2015,,0,,0
-EST,2016,Jüri Ratas,0,hand_unverified,1
+EST,2016,Jüri Ratas,0,hand_verified,1
 EST,2017,,0,,0
 EST,2018,,0,,0
 EST,2019,,0,,0
@@ -4345,10 +4345,10 @@ LVA,2012,,0,,0
 LVA,2013,,0,,0
 LVA,2014,Lamdota Straujuma,0,archigos,1
 LVA,2015,,0,,0
-LVA,2016,,0,,0
+LVA,2016,Māris Kučinskis,0,hand_verified,1
 LVA,2017,,0,,0
 LVA,2018,,0,,0
-LVA,2019,Krišjānis Kariņš,0,hand_unverified,1
+LVA,2019,Krišjānis Kariņš,0,hand_verified,1
 LTU,1945,,0,,0
 LTU,1946,,0,,0
 LTU,1947,,0,,0
@@ -4423,7 +4423,7 @@ LTU,2015,,0,,0
 LTU,2016,,0,,0
 LTU,2017,,0,,0
 LTU,2018,,0,,0
-LTU,2019,,0,,0
+LTU,2019,Gitanas Nausėda,0,hand_verified,1
 MDA,1945,,0,,0
 MDA,1946,,0,,0
 MDA,1947,,0,,0
@@ -4495,10 +4495,10 @@ MDA,2012,,0,,0
 MDA,2013,Iurie Leanca,0,archigos,1
 MDA,2014,,0,,0
 MDA,2015,Chiril Gaburici; Natalia Gherman; Valeriu Strelet,0,archigos,1
-MDA,2016,,0,,0
+MDA,2016,Pavel Filip,0,hand_verified,1
 MDA,2017,,0,,0
 MDA,2018,,0,,0
-MDA,2019,,0,,0
+MDA,2019,Maia Sandu; Pavel Filip; Maia Sandu; Ion Chicu,1,hand_verified,1
 GEO,1945,,0,,0
 GEO,1946,,0,,0
 GEO,1947,,0,,0
@@ -4572,8 +4572,8 @@ GEO,2014,,0,,0
 GEO,2015,,0,,0
 GEO,2016,,0,,0
 GEO,2017,,0,,0
-GEO,2018,,0,,0
-GEO,2019,,0,,0
+GEO,2018,Mamuka Bakhtadze,0,hand_verified,1
+GEO,2019,Giorgi Gakharia,0,hand_verified,1
 ARM,1945,,0,,0
 ARM,1946,,0,,0
 ARM,1947,,0,,0
@@ -4647,7 +4647,7 @@ ARM,2014,,0,,0
 ARM,2015,,0,,0
 ARM,2016,,0,,0
 ARM,2017,,0,,0
-ARM,2018,Nikol Pashinyan,1,hand_unverified,1
+ARM,2018,Karen Karapetyan (acting); Nikol Pashinyan,1,hand_verified,1
 ARM,2019,,0,,0
 AZE,1945,,0,,0
 AZE,1946,,0,,0
@@ -4798,7 +4798,7 @@ KAZ,2015,,0,,0
 KAZ,2016,,0,,0
 KAZ,2017,,0,,0
 KAZ,2018,,0,,0
-KAZ,2019,Kassym-Jomart Tokayev,0,hand_unverified,1
+KAZ,2019,Kassym-Jomart Tokayev,0,hand_verified,1
 KGZ,1945,,0,,0
 KGZ,1946,,0,,0
 KGZ,1947,,0,,0
@@ -4871,7 +4871,7 @@ KGZ,2013,,0,,0
 KGZ,2014,,0,,0
 KGZ,2015,,0,,0
 KGZ,2016,,0,,0
-KGZ,2017,Sooronbay Jeenbekov,0,hand_unverified,1
+KGZ,2017,Sooronbay Jeenbekov,0,hand_verified,1
 KGZ,2018,,0,,0
 KGZ,2019,,0,,0
 TJK,1945,,0,,0
@@ -5095,7 +5095,7 @@ UZB,2012,,0,,0
 UZB,2013,,0,,0
 UZB,2014,,0,,0
 UZB,2015,,0,,0
-UZB,2016,Shavkat Mirziyoyev,0,hand_unverified,1
+UZB,2016,Shavkat Mirziyoyev,0,hand_verified,1
 UZB,2017,,0,,0
 UZB,2018,,0,,0
 UZB,2019,,0,,0
@@ -5245,8 +5245,8 @@ KOR,2012,,0,,0
 KOR,2013,Park Geun-hye,0,archigos,1
 KOR,2014,,0,,0
 KOR,2015,,0,,0
-KOR,2016,,0,,0
-KOR,2017,Moon Jae-in,1,hand_unverified,1
+KOR,2016,Hwang Kyo-ahn (acting),0,hand_verified,1
+KOR,2017,Moon Jae-in,0,hand_verified,1
 KOR,2018,,0,,0
 KOR,2019,,0,,0
 PRK,1945,,0,,0
@@ -5471,6 +5471,6 @@ MNG,2013,,0,,0
 MNG,2014,,0,,0
 MNG,2015,,0,,0
 MNG,2016,,0,,0
-MNG,2017,,0,,0
+MNG,2017,Khaltmaagiin Battulga,0,hand_verified,1
 MNG,2018,,0,,0
 MNG,2019,,0,,0

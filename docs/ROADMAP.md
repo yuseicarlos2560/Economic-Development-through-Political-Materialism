@@ -18,7 +18,7 @@ Progress is logged step by step in `docs/PHASE2_LOG.md` (outcomes) and
 
 ## Remaining
 
-### Step 1 — Turnover merge (Archigos) — DONE (2026-11-02), pending checklist verification
+### Step 1 — Turnover merge (Archigos) — DONE (2026-11-02), checklist verified 2026-12-13
 - Coalition-change variable added same day via DPI2020 (`code/build_coalition.py`);
   1960–1974 gap and CHE gap documented in `docs/PHASE3_LOG.md`.
 - **What:** `Turnover` indicator (leader replaced in year t) + manner-of-exit flag,

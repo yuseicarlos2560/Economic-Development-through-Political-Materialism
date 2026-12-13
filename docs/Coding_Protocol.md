@@ -30,8 +30,10 @@ The critical case is the **structure of political power**. H1 states a null *con
 
 ## 2. Q1 — Who governs: turnover and coalition change
 
-- **Source:** Archigos (Goemans, Gleditsch & Chiozza 2009), covering every effective leader's entry and exit, and its manner (election, coup, succession, natural death), 1875–2015. Post-2015 turnover is hand-coded from constitutional records and news archives.
+- **Source:** Archigos (Goemans, Gleditsch & Chiozza 2009), covering every effective leader's entry and exit, and its manner (election, coup, succession, natural death), 1875–2015. Post-2015 turnover is hand-coded from constitutional records and news archives, cross-checked against REIGN's leader-month series. Every checklist row is verified and records two sources.
 - **Variables:** `Turnover` = 1 in the year the effective leader is replaced. Irregular manner (coup, forced removal) flagged separately — manner matters for the narrative layer.
+- **Post-2015 effective-leader conventions:** retain the country-specific effective-office series used by Archigos and REIGN, including presidential series where applicable; use the party leader in communist states; include acting and caretaker replacements; collapse multiple replacements in one country-year to one event. Switzerland's rotating presidency is not a singular effective-leader replacement and remains zero pending qualitative treatment.
+- **Post-2015 exit manner:** follow Archigos's established-rules test. Constitutional impeachment, voluntary resignation, and constitutionally prescribed succession are regular; military-pressure removal, popular-revolt removal, and rival-government phases contrary to established rules are irregular. The checklist basis states the case-specific application.
 - **Coalition change:** change in the party or coalition holding the executive, coded from election records and government composition (Bueno de Mesquita et al. 2003 motivate the distinction between replacing the leader and replacing the support coalition).
 
 ## 3. Q2a — Formal regime change

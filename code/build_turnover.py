@@ -25,8 +25,10 @@ executive (Federal Council). CHE is coded 0 and flagged for qualitative
 treatment in the case notes.
 
 Post-2015 (Archigos ends 2015): hand-coded entries live in
-data_clean/turnover_post2015_checklist.csv with verified=False until checked
-against constitutional records. Output: data_clean/turnover.csv
+data_clean/turnover_post2015_checklist.csv. Every row must be verified and carry
+source1 and source2. Acting/caretaker leaders count as effective leaders;
+multiple replacements in one year collapse to one event. Output:
+data_clean/turnover.csv
 """
 import pandas as pd
 
@@ -91,13 +93,25 @@ che = turn["iso3"] == "CHE"
 turn.loc[che, ["turnover", "irregular_exit"]] = 0
 turn.loc[che & turn["leader_in"].notna(), "source"] = "excluded_collective_executive"
 
-# post-2015 hand-coded (unverified until checked; see checklist file)
+# post-2015 hand-coded, verified against two recorded sources per checklist row
 post = pd.read_csv("data_clean/turnover_post2015_checklist.csv")
-post = post[post["turnover"] == 1]
-for _, p in post.iterrows():
+verified = post["verified"].astype(str).str.lower().eq("true")
+if not verified.all():
+    raise ValueError("Unverified post-2015 turnover checklist rows remain")
+for field in ["basis", "source1", "source2"]:
+    if post[field].fillna("").astype(str).str.strip().eq("").any():
+        raise ValueError(f"Missing {field} in post-2015 turnover checklist")
+if not set(post["iso3"]).issubset(set(countries["iso3"])):
+    raise ValueError("Unknown country in post-2015 turnover checklist")
+events = post[post["turnover"] == 1]
+if events.duplicated(["iso3", "year"]).any():
+    raise ValueError("Duplicate post-2015 turnover country-year")
+if not events["year"].between(2016, 2019).all():
+    raise ValueError("Post-2015 turnover event outside 2016-2019")
+for _, p in events.iterrows():
     m = (turn["iso3"] == p["iso3"]) & (turn["year"] == p["year"])
     turn.loc[m, ["turnover", "leader_in", "irregular_exit", "source"]] = \
-        [1, p["leader_in"], p.get("irregular_exit", 0), "hand_unverified"]
+        [1, p["leader_in"], p.get("irregular_exit", 0), "hand_verified"]
 
 turn.to_csv(OUT, index=False)
 
