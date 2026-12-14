@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="data_raw">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/data_raw/GSDB-R5.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data_raw/ccpcce_v6.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data_raw/GSDB-FS.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data_raw/atop_5.1__.csv_.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

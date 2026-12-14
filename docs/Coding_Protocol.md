@@ -1,6 +1,6 @@
 # Coding Protocol: Domestic Political Events and External Realignment Episodes
 
-**Status.** Working document. Guides the construction of every variable in equation (1) and Table 1 of `draft2.tex`. Not part of the thesis draft. All China-related cases are excluded from the design.
+**Status.** Working document. Guides the construction of every variable in equation (1) and Table 1 of `draft2.tex`. Not part of the thesis draft. All China-related cases are excluded from the design. The complete Step 4 candidate, evidence, dating, agent, and validation workflow is in `docs/STEP4_CODING_WORKFLOW.md`.
 
 **Principles.**
 
@@ -38,15 +38,17 @@ The critical case is the **structure of political power**. H1 states a null *con
 
 ## 3. Q2a — Formal regime change
 
-- **Definition** (Linz & Stepan 1996; Linz 2000): change in the formal rules governing access to and organization of power.
-- **Observable events:** constitutional replacement or suspension (Comparative Constitutions Project; Elkins, Ginsburg & Melton 2009), abolition/suspension of elections, change in executive-selection rules.
+- **Definition** (Linz & Stepan 1996; Linz 2000): change in the formal rules governing access to and organization of **national political** power.
+- **Observable events:** constitutional replacement or suspension (Comparative Constitutions Project; Elkins, Ginsburg & Melton 2009), abolition/suspension of national elections, or a direct substantive change in: national voting or candidacy rights; national party registration and competition; selection, composition, tenure, succession, or removal of the national executive or legislature; national emergency/decree powers; or checks among national institutions, including constitutional adjudication, impeachment, and legislative audit.
+- **National-scope boundary:** subnational devolution, local offices, territorial boundaries, and municipal autonomy do not qualify by themselves. Rights, economic or social policy, ordinary criminal/civil procedure, labor rules, public administration, and regulatory policy also do not qualify unless the act directly changes one of the national political rules above. Routine court organization and judicial procedure are not automatically constitutional checks on rulers.
+- **Mixed acts and annual collapse:** a mixed decree qualifies if at least one component meets the national-scope rule. Technical corrections, renaming, and transitional implementation without a new general rule do not qualify. Record every qualifying act in the event ledger but collapse them to one `RegimeChange = 1` country-year.
 - **Variable:** `RegimeChange` = 1 in the year of such an event. A new constitution that leaves effective arrangements unchanged is coded here and *not* in §4 — that separation is exactly what the framework is for.
-- **Uncodified orders:** a formal political order does not require a single codified constitution. Constitutional statutes, authoritative conventions, parliamentary rules, and succession arrangements can supply the baseline and the formal event. CCP is a catalogue and candidate source, not proof that an uncodified order is absent or unchanged.
+- **Uncodified orders:** a formal political order does not require a single codified constitution. Constitutional statutes, authoritative conventions, parliamentary rules, and succession arrangements can supply the baseline and the formal event. CCP is a catalogue and candidate source, not proof that an uncodified order is absent or unchanged. CCP establishes that an amendment occurred; the legal text must establish its qualifying content. An article number alone is insufficient.
 - **Formal dating:** use promulgation or formal entry into force. Keep that date separate from the effective-implementation date used in §4.
 
 ## 4. Q2b — Structure of political power (the hard category)
 
-**Definition** (García-Trevijano): the *effective* organization and control of power — separation or concentration of powers in practice, independence of representation, party–state relationship, capacity to control rulers.
+**Definition** (García-Trevijano): the *effective* organization and control of power — separation or concentration of powers in practice, independence of representation, party–state relationship, capacity to control rulers. `StructuralChange` is the episode-level name for this determination; the panel field remains `power_structure`.
 
 **Four dimensions, each with observable proxies:**
 
@@ -57,7 +59,7 @@ The critical case is the **structure of political power**. H1 states a null *con
 | (c) Party–state fusion | Ruling-party control over apparatus appointments (PDVSA purge 2002–03); state resources systematically funding the ruling party |
 | (d) Control of rulers | Abolition of term limits (Venezuela 2009 referendum); instances of rulers actually removed by institutional checks |
 
-**Decision rule:** `PowerStructure` transformation = documented change in **≥2 of the 4 dimensions within a 3-year window**, each anchored to a primary legal or institutional act. This deliberately mirrors the severance rule in §6 — the domestic and international sides of the model use the same evidentiary standard.
+**Decision rule:** `PowerStructure` transformation = documented change in **≥2 of the 4 dimensions within a 3-year window**, each anchored to a primary legal or institutional act and supported by operative evidence. A three-year window means `effective_end_year - effective_start_year <= 2`. Formal enactment without implementation or operative change cannot supply a dimension. This deliberately mirrors the severance rule in §6 — the domestic and international sides of the model use the same evidentiary standard.
 
 **What this resolves:** Venezuela is no longer "contested" by opinion — the rule produces a determinate coding (transformation, consummated by 2009 at the latest). Borderline cases get interval codes with robustness at both endpoints.
 
@@ -66,10 +68,12 @@ The critical case is the **structure of political power**. H1 states a null *con
 ### 4.1 Operational clarifications from the Spain/UK/US/France calibration
 
 - **Change is not completion.** A positive code records effective change, not arrival at democracy, Trevijano's republican ideal, or complete representation/separation/control. Do not add an unregistered magnitude or democratic-completion threshold.
-- **Representation:** franchise expansion changes access but does not automatically change independence of representation. Vertical devolution changes the allocation of authority but does not by itself change the independence of the existing national representation. Electoral-system changes must affect direct/territorial representation, opposition participation, or representatives' dependence on party leadership.
-- **Party financing:** systematic state financing of permanent party organizations can support dimension (c) only when the record demonstrates durable party–state integration. Candidate-specific subsidies, election-cost reimbursement, and campaign-finance regulation do not qualify automatically. Apply the same organizational-integration test in every country; if that evidence is unresolved, the contributing dimension and episode remain provisional.
+- **Operative evidence:** each dimension needs an authoritative act plus implementation and evidence that authority or capacity actually changed. Examples include an institution beginning operation with independent appointment and decision powers, or a court actually exercising expanded review. Later elections and alternation may corroborate effectiveness but cannot supply a dimension or move the threshold date.
+- **Electoral governance:** transferring durable electoral administration or adjudication out of executive control can qualify under dimension (a), but formal autonomy with continued executive control does not. Repeated strengthening of the same checking dimension remains dimension (a).
+- **Representation:** franchise expansion changes access but does not automatically change independence of representation. Vertical devolution changes the allocation of authority but does not by itself change the independence of the existing national representation. Electoral-system changes must affect direct/territorial representation, opposition exclusion, or representatives' dependence on party leadership. Adding proportional seats or changing seat shares alone is arithmetic representation and does not establish dimension (b).
+- **Party financing:** systematic state financing of permanent party organizations can support dimension (c) only when the record demonstrates durable party–state integration. Candidate-specific subsidies, election-cost reimbursement, and campaign-finance regulation do not qualify automatically. Rule-based financing of permanent ordinary party activities can satisfy this test even when it replaces discretionary ruling-party capture with multiparty state integration; the direction must be recorded as mixed rather than described as simple separation. Apply the same organizational-integration test in every country; if that evidence is unresolved, the contributing dimension and episode remain provisional.
 - **Control of rulers:** routine elections, parliamentary resistance, court decisions, and removals under existing rules document the operation of a check, not a change in that check. Formal succession rules are not relabelled as a new capacity to control rulers.
-- **Effective dating:** the principal panel year is the year the second qualifying dimension becomes effective. Preserve the full process interval and endpoint/midpoint robustness for uncertain cases. Persistence does not generate a new event each year.
+- **Effective dating:** the principal panel year is the year the second qualifying dimension becomes effective. Preserve the full process interval and endpoint/midpoint robustness for uncertain cases. Persistence does not generate a new event each year. Use effective rather than promulgation years when evaluating the three-year window; delayed implementation cannot create an event retroactively.
 - **No relabelling:** one act cannot satisfy two dimensions merely because it has two descriptions. Distinct substantive effects must be independently demonstrated.
 
 ## 5. Q3 — State-apparatus restructuring

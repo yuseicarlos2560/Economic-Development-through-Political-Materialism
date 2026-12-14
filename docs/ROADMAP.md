@@ -57,6 +57,9 @@ Progress is logged step by step in `docs/PHASE2_LOG.md` (outcomes) and
 - **What:** `RegimeChange` from constitutional events (CP §3, uses CCP);
   `PowerStructure` per the four-dimension, ≥2-in-3-years rule (CP §4);
   apparatus restructuring for Table 1 row 2 (CP §5).
+- **Calibration:** Spain/UK/US/France completed 2026-11-04; full-period Mexico
+  example added 2026-12-13 (`case_notes/MEX_Step4_example.md`), with 36 formal
+  event years and one structural event in 1997, pending user review.
 - **Why:** β₄, β₅ (draft2.tex:214); resolves the Venezuela crux determinately (CP §4).
 - **Depends on:** step 2 (CCP) + case-document reading.
 

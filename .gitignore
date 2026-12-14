@@ -18,3 +18,6 @@ __MACOSX/
 
 # Raw data is re-downloadable and too large for GitHub (see docs/DATA_SOURCES.md)
 data_raw/
+
+# Downloaded books
+books/

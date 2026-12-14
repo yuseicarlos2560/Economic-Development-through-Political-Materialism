@@ -840,3 +840,76 @@ pre-2016 values with the prior output, a 56/56 key match between the checklist a
 merged manual events, no `hand_unverified` rows, three post-2015 irregular events,
 and zero CHE turnover. Step 1's checklist-verification deferral is closed; the panel
 merge remains Step 5.
+
+---
+
+## 2026-12-13 — Step 4 rule revision and full-period Mexico example
+
+**Task.** Revised the formal `RegimeChange` and effective `StructuralChange`
+(`power_structure`) rules and applied them to Mexico for every year 1945–2019.
+No economic outcomes, V-Dem, or Polity evidence was used. Deliverables:
+`case_notes/MEX_Step4_example.md` and `data_clean/regime_structural.csv`.
+The example remains calibration material pending user review and is not panel-merged.
+
+**RegimeChange revision.** CCP identifies an amendment candidate; the legal text must
+establish direct national political content. Qualifying content is national voting or
+candidacy, national party competition, selection/composition/tenure/removal of national
+executive or legislative officers, national emergency powers, or checks among national
+institutions. Subnational devolution/local offices, rights, economic/social policy,
+ordinary criminal procedure, labor rules, public administration, technical renaming,
+and transitional implementation do not qualify by themselves. Mixed decrees qualify
+through one substantive national component. Multiple acts collapse to one annual
+indicator. The UK calibration note now records that devolution alone is excluded under
+this national-scope clarification.
+
+**StructuralChange revision.** `StructuralChange` is the episode label and
+`power_structure` remains the panel field. Each dimension needs an authoritative act
+plus implementation and operative evidence. The three-year test uses effective years,
+with `end-start <= 2`; delayed implementation cannot create an event retroactively.
+Electoral governance can support dimension (a) only when authority actually leaves
+executive control. PR-seat or seat-share changes alone are arithmetic representation,
+not dimension (b): exclusion or party-dependence must change. Rule-based financing of
+permanent ordinary party activities can satisfy dimension (c)'s durable-integration
+test; replacing discretionary ruling-party capture with multiparty state integration
+is direction-mixed change. Elections and alternation corroborate operation but cannot
+supply a dimension or move the threshold date.
+
+**Mexico formal audit.** CCP records 60 amendment years. The revised content review
+accepts 36 RegimeChange years and excludes 24, with every accepted event and every
+exclusion reason listed in the case note. The 1988 foreign-policy-principles amendment
+is excluded because it did not change institutional authority. The 2016 Mexico City
+reform is excluded under the subnational/renaming boundary. All accepted rows use CCP
+plus the Cámara de Diputados decree/article record, with additional INE, judicial,
+and legal sources for load-bearing judgments.
+
+**Accepted StructuralChange.** PS-MEX-01 [1994,1997], principal year **1997**,
+medium-high confidence. Dimension (a) is the 31 December 1994 judicial redesign,
+implemented 1 February 1995, with expanded Supreme Court constitutional review and
+Federal Judicial Council; operative review is independently documented. Dimension (c)
+is the 22 August 1996 electoral/party-finance reform, effective in the 1997 federal
+election: permanent party organizations received rule-based public financing while
+discretionary PRI-state capture declined. IFE autonomy supplies additional (a), not a
+new dimension. Effective years 1995 and 1997 satisfy the three-year rule. The 1997
+Chamber result and 2000 presidential alternation corroborate operation; neither is a
+new event or dimension.
+
+**Rejected combinations.** The note explicitly rejects or holds below threshold
+1951, 1953, 1960–63, 1966–67, 1969, 1972–74, 1977–82, 1982, 1985–87, 1990–93,
+1993–95, 1999–2004, 2007–09, 2011–14, 2013–16, and 2019. The main grounds are one
+dimension only, seat arithmetic without changed independence, continued executive
+control, no operative second dimension, or effective dates outside the window. Thus
+the annual example has 36 formal ones and a single structural one in 1997.
+
+---
+
+## 2026-12-13 — CHISOLS v5.0 acquired
+
+Downloaded the official CHISOLS v5.0 state-year and leader-level CSV/DTA files,
+user manual, paired country narratives, and master bibliography from chisols.org into
+`data_raw/CHISOLS/`. The state-year file has 11,338 rows and 113 fields for
+1919–2018; the leader file has 2,746 spells. Coverage is 69/73 panel countries;
+ISL, LUX, MLT, and SUR are absent. `docs/DATA_SOURCES.md` now records exact paths,
+variables, continuity rules, and limitations, and `paper/bib.bib` adds Mattes, Leeds
+& Matsumura (2016). CHISOLS is available for Turnover reconciliation and SOLS
+robustness. Its Polity/CGV/GWF-derived regime fields are validation inputs only and
+do not replace legal-event RegimeChange or effective StructuralChange coding.

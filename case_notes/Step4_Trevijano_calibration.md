@@ -137,13 +137,15 @@ parliamentary sovereignty, territorial election of MPs, executive dependence on 
 Commons, and the judicial functions of the Lords. The absence of a single codified
 constitution is not missing evidence and does not make CCP `non-event` dispositive.
 
-Formal qualifying anchors include the Representation of the People Act 1948,
+Formal candidates reviewed include the Representation of the People Act 1948,
 Parliament Act 1949, Life Peerages Act 1958, Peerage Act 1963, Representation of the
 People Act 1969, European Communities Act 1972, devolution and Human Rights Acts of
 1998, House of Lords Act 1999, Constitutional Reform Act 2005, and Fixed-term
 Parliaments Act 2011. These are not automatically power-structure transformations.
-Consolidation, technical electoral administration, and changes unrelated to access or
-organization remain excluded.
+Under the national-scope clarification introduced in the Mexico example, devolution
+alone is excluded from national `RegimeChange` unless it changes national political
+access or authority. Consolidation, technical electoral administration, and changes
+unrelated to access or organization remain excluded.
 
 ### Independent effective-power determination
 
