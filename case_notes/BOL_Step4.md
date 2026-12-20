@@ -1,8 +1,8 @@
 # Bolivia Step 4 — RegimeChange and StructuralChange, 1945–2019
 
-**Status: calibration pending user review; these are staging rows pending canonical
-merge.** The annual file is `.step4_work/BOL.csv`. Bolivia is one continuous panel
-country throughout the 1938, 1945, 1947, 1961, 1967 and 2009 constitutional orders,
+**Status: calibration pending user review; canonical rows merged.** The annual rows
+are in `data_clean/regime_structural.csv`. Bolivia is one continuous panel country
+throughout the 1938, 1945, 1947, 1961, 1967 and 2009 constitutional orders,
 the civil/military and other de facto orders, provisional governments, democratic
 restorations and constituent processes. A coup or a replacement constitution changes
 the national legal order, not the BOL identifier. No economic outcome, V-Dem, Polity
@@ -18,9 +18,10 @@ operative evidence where expressly stated.
 - `StructuralChange = 1` in **12 principal years**: **1951, 1956, 1966, 1974,
   1979, 1980, 1982, 1997, 2000, 2008, 2009 and 2019**.
 - CCP has exactly **75 BOL chronology rows**: five new constitutions, five amendments,
-  one reinstatement and 64 non-events. Nine CCP events qualify on their constitutional
-  content; 2002 remains positive through separate statutes after its proposed
-  constitutional text is excluded; 1968 is excluded. Thirty-one CCP non-event years
+  one reinstatement and 64 non-events. Eight CCP events qualify directly on their
+  constitutional content; 2002 and 2005 are positive through separate statutes rather
+  than independent acceptance of the CCP-recorded amendment content; 1968 is excluded.
+  Thirty-one CCP non-event years
   qualify through separate official acts. No CCP event requires a year correction.
 - Formal dates are promulgation or the instrument's prescribed formal entry into force.
   Operative dates are separate. Thus the 1994 constitutional reform remains a 1994
@@ -615,7 +616,7 @@ more than two years.
 
 ## 7. Annual-file construction and interpretation
 
-`.step4_work/BOL.csv` contains exactly 75 rows, 1945–2019 inclusive, with the required
+`data_clean/regime_structural.csv` contains exactly 75 rows, 1945–2019 inclusive, with the required
 six-column schema:
 
 - `regime_change = 1` for RC-BOL-01 through RC-BOL-41, otherwise 0;

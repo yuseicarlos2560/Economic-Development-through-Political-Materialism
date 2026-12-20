@@ -55,6 +55,7 @@ All paths below are relative to the repository root. Row counts describe the cur
 | `data_clean/acceleration_episodes.csv` | 69 | Mechanically screened acceleration episodes in 54 countries |
 | `data_clean/turnover.csv` | 5,475 | Leader turnover and irregular-exit indicators |
 | `data_clean/coalition.csv` | 5,475 | Executive-party/coalition-change indicator, principally 1975–2019 |
+| `data_clean/regime_structural.csv` | 1,425 | Calibration country-year RegimeChange and StructuralChange coding for 19 countries, with sourced case notes and user review pending |
 | `data_clean/episodes.csv` | 73 | Curated realignments: 46 entries, 25 severances, and 2 severance threats |
 | `data_clean/realignment_candidates.csv` | 128 | Outcome-blind mechanical candidates subsequently accepted or rejected in case notes |
 | `data_clean/sphere_roster_screen.csv` | 5,034 | Screening roster of country-year-sphere memberships from formal signals |
@@ -138,7 +139,7 @@ Important reproduction details:
 
 - There is no master build script or one-command pipeline.
 - Builders overwrite their output CSVs. `build_episode_sources.py` also replaces the marked episode table in `docs/EPISODE_SOURCES.md`.
-- `countries.csv`, `panel_spine.csv`, `episodes.csv`, `bloc_membership.csv`, and `turnover_post2015_checklist.csv` contain curated input and are not generated from raw data by these scripts.
+- `countries.csv`, `panel_spine.csv`, `episodes.csv`, `regime_structural.csv`, `bloc_membership.csv`, and `turnover_post2015_checklist.csv` contain curated input and are not generated from raw data by these scripts.
 - `screen_realignment.py` reads the curated `episodes.csv` to label calibration overlaps; it does not adjudicate candidates. Acceptance and rejection decisions live in `episodes.csv` and `case_notes/`.
 - Rebuilding against a different source vintage can change results. Record any such update in the methods logs.
 
@@ -177,6 +178,7 @@ Tracked PDFs are available for `draft2.tex` and `proposal.tex`. LaTeX intermedia
 | `docs/ROADMAP.md` | Completed phases and remaining Steps 4–9 |
 | `docs/Core_Concepts.md` | Concept definitions and theoretical references |
 | `docs/Coding_Protocol.md` | Operational rules for every planned variable |
+| `docs/STEP4_CODING_WORKFLOW.md` | End-to-end RegimeChange/StructuralChange candidate, evidence, dating, agent, and validation workflow |
 | `docs/thresholds.md` | Pre-registered disruption and acceleration thresholds |
 | `docs/DATA_SOURCES.md` | Raw-data manifest, versions, coverage, and citations |
 | `docs/EPISODE_SOURCES.md` | Source-anchor register and per-episode evidence mapping |

@@ -60,6 +60,13 @@ Progress is logged step by step in `docs/PHASE2_LOG.md` (outcomes) and
 - **Calibration:** Spain/UK/US/France completed 2026-11-04; full-period Mexico
   example added 2026-12-13 (`case_notes/MEX_Step4_example.md`), with 36 formal
   event years and one structural event in 1997, pending user review.
+- **Country sweep:** two agents at a time completed ESP, FRA, DEU, RUS, GBR, ITA,
+  POL, VEN, CUB, and VNM. Together with MEX these supply 825 canonical rows in
+  `data_clean/regime_structural.csv`, each linked to a sourced country case note.
+  ARG and BRA rows were committed separately. Full workflow:
+  `docs/STEP4_CODING_WORKFLOW.md`. All sweep results remain calibration pending
+  user review. BOL and CHL were subsequently audited and merged, followed by COL,
+  PER, GRC, and HUN, bringing the canonical file to 19 countries and 1,425 rows.
 - **Why:** β₄, β₅ (draft2.tex:214); resolves the Venezuela crux determinately (CP §4).
 - **Depends on:** step 2 (CCP) + case-document reading.
 

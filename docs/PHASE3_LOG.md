@@ -913,3 +913,129 @@ variables, continuity rules, and limitations, and `paper/bib.bib` adds Mattes, L
 & Matsumura (2016). CHISOLS is available for Turnover reconciliation and SOLS
 robustness. Its Polity/CGV/GWF-derived regime fields are validation inputs only and
 do not replace legal-event RegimeChange or effective StructuralChange coding.
+
+---
+
+## 2026-12-19 — Step 4 ten-country sweep completed with Cuba and Vietnam
+
+**Workflow.** Completed the requested ten-country sweep in five two-agent waves:
+ESP/FRA, DEU/RUS, GBR/ITA, POL/VEN, and CUB/VNM. Agents wrote country-specific notes
+and staging CSVs; the parent reviewed legal/operative reasoning, validated IDs and
+windows, and performed each canonical merge. Interrupted agents were resumed with
+their original context. The exact end-to-end procedure and reasoning are registered
+in `docs/STEP4_CODING_WORKFLOW.md`.
+
+**Final wave.** CUB has 19 RegimeChange years and six StructuralChange episodes with
+principal years 1952, 1959, 1961, 1976, 1993, and 2019. PS-CUB-03 (1961) is medium
+confidence with 1962 as a consolidation-based alternative endpoint. VNM has 30
+RegimeChange years and one StructuralChange episode, PS-VNM-01 in 1946. VNM maintains
+DRV-to-unified-Vietnam continuity, date-corrects the 1959 Constitution, excludes
+South Vietnamese legal events, and does not code Đổi Mới as a structural event by
+itself. Both countries' annual rows are merged into
+`data_clean/regime_structural.csv`, with named sources and rejected candidates in
+`case_notes/CUB_Step4.md` and `case_notes/VNM_Step4.md`.
+
+**Requested sweep totals.** Including the earlier MEX example, the eleven countries
+coded under this workflow have 825 annual rows, 342 formal RegimeChange events, and
+54 StructuralChange threshold events. Country counts are: MEX 36/1, ESP 24/3,
+FRA 24/3, DEU 30/5, RUS 30/4, GBR 42/6, ITA 34/3, POL 39/11, VEN 34/11,
+CUB 19/6, VNM 30/1 (formal/structural). All are calibration pending user review.
+
+**Canonical scope.** ARG and BRA were added in a separate committed wave and are
+preserved. The complete canonical file therefore has 13 countries and 975 rows.
+BOL and CHL have separate case notes/staging files but were not part of this merge.
+The final audit checks annual spines, sequential IDs, structural threshold placement,
+case-note linkage and source registers, CCP dispositions, effective windows, and
+preservation of pre-existing canonical rows.
+
+---
+
+## 2026-12-20 — Step 4 continuation: Bolivia and Chile merged
+
+Audited the pre-existing BOL and CHL case notes/staging files with two agents against
+`docs/STEP4_CODING_WORKFLOW.md`, then merged both into
+`data_clean/regime_structural.csv`.
+
+BOL has 41 RegimeChange years and 12 StructuralChange episodes, with principal years
+1951, 1956, 1966, 1974, 1979, 1980, 1982, 1997, 2000, 2008, 2009, and 2019. The audit
+corrected the note's CCP summary: eight CCP events qualify directly; 2002 and 2005
+are positive through separate statutes. No annual coded value changed.
+
+CHL has 38 RegimeChange years and six StructuralChange episodes, with principal years
+1973, 1977, 1987, 1990, 2006, and 2016. The audit corrected RC-CHL-29's description:
+Law 19.806 Article 20 extended party-affiliation ineligibility to Public Ministry
+personnel. No annual coded value changed.
+
+Both audits confirmed 75-row spines, sequential IDs, named sources, complete CCP
+dispositions, distinct effective dimensions, three-year windows, and no rolling
+persistence. The canonical file now contains 15 countries and 1,125 rows. All 975
+pre-existing rows were preserved exactly. Results remain calibration pending user
+review.
+
+---
+
+## 2026-12-20 — Step 4 continuation: Colombia and Peru merged
+
+Completed COL and PER with two agents using `docs/STEP4_CODING_WORKFLOW.md`, reviewed
+the interpretation-sensitive episodes, validated the annual files, and merged both
+into `data_clean/regime_structural.csv`.
+
+COL has 33 RegimeChange years and six StructuralChange episodes, with principal years
+1956, 1958, 1974, 1991, 2006, and 2018. PS-COL-03 retains the long 1957–1974 National
+Front process interval, but its two effective dimensions—open presidential competition
+and the end of mandatory partisan alternation—both operate in 1974. PS-COL-01 is medium
+confidence. The 1994 permanent party-finance mechanism is distinguished from the 2003
+amount revision.
+
+PER has 31 RegimeChange years and nine StructuralChange episodes, with principal years
+1948, 1962, 1968, 1980, 1992, 1995, 1997, 2000, and 2006. PS-PER-06 records 1996 as an
+alternative endpoint if Constitutional Court installation rather than CNM operation is
+required. PS-PER-09 is medium confidence: its party–state dimension rests on recurring
+non-electoral state-media support beginning in 2004, not the unimplemented direct cash
+fund. A strict cash-only interpretation removes that episode. The 2019 candidate window
+is rejected because the JNJ/finance machinery lacked operative implementation and only
+one self-executing dimension was established.
+
+Both country notes contain named URL sources, complete CCP dispositions, non-CCP acts,
+operative evidence, rejected windows, and confidence judgments. Validation confirmed
+75-row spines, sequential IDs, structural threshold placement, and source linkage. The
+canonical file now has 17 countries and 1,275 rows; all 1,125 pre-existing rows were
+preserved exactly. Results remain calibration pending user review.
+
+---
+
+## 2026-12-20 — Step 4 continuation: Greece and Hungary merged
+
+Completed GRC and HUN with two agents using `docs/STEP4_CODING_WORKFLOW.md`, resumed
+the interrupted Greece agent with its original context, reviewed the substantive
+judgments, validated both annual files, and merged them into
+`data_clean/regime_structural.csv`.
+
+GRC has 34 RegimeChange years and five StructuralChange episodes, with principal years
+1947, 1967, 1974, 1985, and 1998. PS-GRC-01 is medium confidence because its checking
+dimension treats the 1946 Parliament as reconstituted after dictatorship and occupation;
+rejecting that interpretation removes the 1947 episode. PS-GRC-04 uses durable party
+finance in 1984 and closed-list representation in 1985, with 1986 retained as the
+alternative endpoint based on the presidential-power transfer. PS-GRC-05 pairs the 1997
+replacement permanent-party finance cycle with the Ombudsman's operation in 1998;
+rejecting replacement finance as mere persistence removes that episode. All 15 CCP
+constitutional events have recorded dispositions, and the 1967 CCP non-event is accepted
+through the coup instruments.
+
+HUN has 38 RegimeChange years and four StructuralChange episodes, with principal years
+1946, 1949, 1990, and 2011. PS-HUN-01 is medium-high confidence and pairs the operative
+1945 party-list election with the 1946 republican allocation of checking authority.
+PS-HUN-04 is medium confidence: the principal reading pairs the 2010 constitutional-review
+restriction with operative public-media appointment capture in 2011; 2012 is retained as
+an alternative endpoint using judicial-administration implementation. The 2017–2019
+candidate is rejected because the separate administrative courts never operated and
+campaign/KESMA evidence did not establish a second qualifying dimension. All 32 CCP event
+years have dispositions, including the documented 1995 CCP/official-record discrepancy.
+
+Both notes contain named URL source registers, accepted formal ledgers, non-CCP statutes,
+operative evidence, rejected windows, confidence judgments, and annual-ID linkage.
+Validation confirmed 75-row spines, exact schemas, binary indicators, sequential IDs,
+structural threshold placement, source-key coverage, and effective pairs satisfying the
+three-year rule. The canonical file now has 19 countries and 1,425 rows, with 656 formal
+and 121 structural events; all 1,275 pre-existing rows were preserved byte-for-byte.
+Results remain calibration pending user review.

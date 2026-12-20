@@ -1,10 +1,9 @@
 # Chile Step 4 — RegimeChange and StructuralChange, 1945–2019
 
-**Status: calibration pending user review; staging rows pending canonical merge.**
-The annual rows are in `.step4_work/CHL.csv`. They have not been merged into
-`data_clean/regime_structural.csv`. `StructuralChange` is the episode-level label
-for the panel's `power_structure` variable. No economic outcome, V-Dem, Polity, or
-CHISOLS classification was used. Elections and alternation corroborate operation
+**Status: calibration pending user review; canonical rows merged.** The annual rows
+are in `data_clean/regime_structural.csv`. `StructuralChange` is the episode-level
+label for the panel's `power_structure` variable. No economic outcome, V-Dem, Polity,
+or CHISOLS classification was used. Elections and alternation corroborate operation
 only where expressly stated.
 
 Chile is **one continuous panel country** throughout. CHL covers the same national
@@ -255,7 +254,7 @@ supplies the event. S1+S2 are included in every row to make that partition clear
 | RC-CHL-26 | 1998 | Amendment, evntid 3805 | Law 19.597, promulgated 24 December 1998, required prior hearing of the Supreme Court before amendment of the judiciary's organic law, creating a general judicial checking channel | S1, S2, S11 |
 | RC-CHL-27 | 1999 | Amendment, evntid 2126 | Law 19.643 changed presidential second-round selection and TRICEL composition; Laws 19.611 and 19.634 concern general equality wording and education | S1, S2, S11 |
 | RC-CHL-28 | 2000 | Amendment, evntid 2127 | Law 19.671 changed the general constitutional-reform ratification procedure; Law 19.672's ex-president status is not the qualifying basis | S1, S2, S11 |
-| RC-CHL-29 | 2002 | Non-event | Law 19.806 Article 20 directly changed the disqualification threshold for affiliation to national political parties; its many ordinary criminal-procedure provisions are excluded | S1, S2, S12 |
+| RC-CHL-29 | 2002 | Non-event | Law 19.806 Article 20 extended party-affiliation ineligibility to Public Ministry personnel, directly changing national party-access rules; its many ordinary criminal-procedure provisions are excluded | S1, S2, S12 |
 | RC-CHL-30 | 2003 | CCP amendment excluded; separate statute accepted | Law 19.876 concerns secondary education. Law 19.884 independently created general national party/candidate electoral finance, spending limits, public reimbursement, reporting and control | S1, S2, S11, S12 |
 | RC-CHL-31 | 2004 | Non-event | Laws 19.963 and 19.964 created new general national electoral-spending sanctions and public-reimbursement/reporting procedures | S1, S2, S12 |
 | RC-CHL-32 | 2005 | Amendment, evntid 2129, plus statute | Law 20.050 eliminated designated/life senators, shortened presidential tenure, strengthened Chamber/Constitutional Tribunal/Comptroller checks and recast emergency and military authority; Law 20.053 changed national campaign-finance rules | S1, S2, S11, S12, S15 |
@@ -577,7 +576,7 @@ effective gap greater than two years.
 
 ## 7. Annual-file construction and interpretation
 
-`.step4_work/CHL.csv` contains exactly 75 rows, 1945–2019 inclusive, with the
+`data_clean/regime_structural.csv` contains exactly 75 rows, 1945–2019 inclusive, with the
 required six-column schema:
 
 - `regime_change = 1` for RC-CHL-01 through RC-CHL-38, otherwise 0;
