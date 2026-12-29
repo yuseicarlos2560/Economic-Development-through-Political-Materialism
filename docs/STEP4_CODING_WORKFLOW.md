@@ -440,6 +440,15 @@ The sweep uses **two country agents at a time**.
 9. Update the note to state that its rows are merged and point to the canonical file.
 10. Begin the next two-country wave.
 
+For token-efficient country waves, the parent may prepare compact CCP inputs before
+dispatch. The chronology extract must retain all 75 panel years and an explicit
+`ccp_coverage` flag; missing coverage is not a non-event. The content extract must
+retain every event row, including content-only events and chronology/content
+discrepancies rather than forcing the two files to agree. Agents use targeted official
+repositories for legal content and operative evidence. Case notes cite the original
+raw CCP paths, and temporary extracts are removed only after canonical validation.
+This changes input handling and search order, never the substantive coding tests.
+
 ### Reasoning
 
 Unique country files prevent concurrent-write conflicts. Parent review prevents a
