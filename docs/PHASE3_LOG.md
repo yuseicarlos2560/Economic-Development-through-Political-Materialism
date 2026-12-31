@@ -1626,3 +1626,621 @@ confirmed 75-row spines, sequential IDs, source linkage, binary flags, and effec
 windows. The canonical file now has 54 countries and 4,050 rows, with 1,760 formal and
 332 structural events; all 3,900 pre-existing rows were preserved byte-for-byte. Results
 remain calibration pending user review.
+
+
+
+---
+
+## 2026-12-29 — Step 4 continuation: Uruguay merged
+
+Completed and independently reviewed URY, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+URY has 31 RegimeChange years and eight StructuralChange episodes in 1952, 1967,
+1973, 1976, 1982, 1985, 1999, and 2010. The 1966-approved Constitution is coded in
+1967, when it was published and brought into force. PS-URY-01 and PS-URY-02 treat
+constitutionally guaranteed party quotas in the national executive as party–state
+integration and record the rejection condition if that application is not accepted.
+PS-URY-05 uses controlled three-party internal competition in 1982 while recording
+the continuing exclusion of Frente Amplio. PS-URY-08 pairs operative judicial/data
+checking with the first permanent-party payment cycle in 2010; 2012 is retained as
+an alternative endpoint using INDDHH installation. The proposed 1977 structural
+episode is rejected for lacking a second dimension. All 15 CCP events are
+dispositioned, including the 1966 date correction and exclusions in 1979, 1980, and
+2004.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 55 countries and
+4,125 rows, with 1,791 formal and 340 structural events; all 4,050 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+---
+
+## 2026-12-29 — Step 4 continuation: Albania merged
+
+Completed and independently reviewed ALB, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+ALB has 32 RegimeChange years and five StructuralChange episodes in 1946, 1991,
+1992, 2009, and 2017. PS-ALB-01 is medium confidence because the exclusive-slate
+evidence is historically documented but the early legal package is less accessible
+than the modern QBZ record. PS-ALB-04 uses the valid 2008–2009 window; waiting for
+the 2012 presidential election would exceed the effective-window rule. PS-ALB-05
+uses constitution of the vetting bodies in 2017, with their first case in 2018 as a
+documented alternative endpoint. CCP rows for 1953, 1954, 1955, and 1983 are
+excluded because their content is imputed and independent primary evidence did not
+establish a qualifying national rule. All 17 CCP events are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 56 countries and
+4,200 rows, with 1,823 formal and 345 structural events; all 4,125 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+---
+
+## 2026-12-29 — Step 4 continuation: Austria merged
+
+Completed and independently reviewed AUT, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+AUT has 51 RegimeChange years and seven StructuralChange episodes in 1946, 1949,
+1963, 1975, 1987, 1993, and 2014. PS-AUT-02 rests on voter-dependent candidate
+selection rather than seat arithmetic. PS-AUT-03 distinguishes the first permanent
+parliamentary-club finance mechanism from later replacements. PS-AUT-05 uses the
+budget framework's legal effective year 1987, with 1986 retained as the alternative
+budget-preparation interpretation. PS-AUT-06 uses the 1991 administrative-review
+change and preference voting effective in 1993; the 1994 election corroborates
+operation without moving the endpoint. PS-AUT-07 pairs the replacement party-
+finance regime with administrative courts operative in 2014. The 1971 electoral
+replacement retained the loosely bound list and therefore does not establish a new
+representation dimension. The 2000 party amendment is an amount revision and leaves
+that year at zero. The 2015 norm-review expansion cannot create a rolling episode
+and falls three years after the 2012 finance change. All 55 CCP events are
+dispositioned.
+
+The case note contains named official URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 57 countries and
+4,275 rows, with 1,874 formal and 352 structural events; all 4,200 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+---
+
+## 2026-12-29 — Step 4 continuation: Belgium merged
+
+Completed and independently reviewed BEL, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+BEL has 30 RegimeChange years and seven StructuralChange episodes in 1985, 1988,
+1991, 1996, 2000, 2003, and 2014. PS-BEL-01 treats repeal of the special Senate
+eligibility categories as changed representative independence and records the
+rejection alternative. PS-BEL-02 uses the 1987 Brabant candidate/territorial rule
+and the Court's expanded adjudication in 1988 without recycling that Court change
+in 1989. PS-BEL-03 requires actual recurring permanent-party payments. PS-BEL-04
+uses observed application of candidate-list rules in 1996 and retains 1995 as the
+immediate-self-execution alternative. PS-BEL-06 uses actual operation of the 5%
+mandate-exclusion threshold in 2003. PS-BEL-07 pairs the operative Ombudsman
+integrity mandate with indirect Senate selection in 2014. Formal dating uses 2002
+for Article 157 while the separate Court statute remains positive in 2003. All 30
+CCP events are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 58 countries and
+4,350 rows, with 1,904 formal and 359 structural events; all 4,275 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+---
+
+## 2026-12-29 — Step 4 continuation: Cyprus merged
+
+Completed and independently reviewed CYP, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+CYP has 27 RegimeChange years and six StructuralChange episodes in 1960, 1965,
+1998, 2012, 2016, and 2019. The 1945–1959 colonial order was researched directly
+because CCP coverage begins in 1960. Northern Turkish Cypriot administrations and
+their constitutions remain separate legal orders and are not merged into the
+Republic's series. PS-CYP-02 treats the unified electoral roll as effective in
+1965, with the 1968 election as corroboration; requiring implementation in 1968
+would defeat the pair. PS-CYP-03 uses the first documented Ombudsman appointment
+under the 1995 House-consent rule, with 1996 as the textual-capacity alternative.
+PS-CYP-04 requires recurring operating support and audit rather than one-off
+campaign reimbursement. PS-CYP-05 pairs the higher party-exclusion threshold with
+the Administrative Court's actual 2016 commencement. PS-CYP-06 pairs operative
+2017 accountability reforms with the self-executing 2019 executive term limit.
+Four official 2019 amendments absent from CCP make that year formally positive.
+All nine CCP events are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 59 countries and
+4,425 rows, with 1,931 formal and 365 structural events; all 4,350 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+---
+
+## 2026-12-29 — Step 4 continuation: Czechia merged
+
+Completed and independently reviewed CZE, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+CZE has 36 RegimeChange years and ten StructuralChange episodes in 1946, 1948,
+1954, 1971, 1990, 1994, 2004, 2009, 2013, and 2018. The note establishes
+Czechoslovak-to-Czech continuity, independently researches the 48 pre-CCP years,
+and excludes Slovak-only acts. PS-CZE-02 rests on the effective KSČ takeover and
+single National Front list. PS-CZE-03 uses operative prosecutorial supervision and
+single-member territorial representation, excluding seat arithmetic. PS-CZE-07
+depends on treating the first direct MEP delegation as a new representative channel
+and records the rejection alternative. PS-CZE-08 uses actual Lisbon treaty review
+and the valid general Act 319/2009; the annulled one-off Act 195/2009 is excluded.
+PS-CZE-10 pairs the oversight office's 2017 operation with recurring political-
+institute payments documented in 2018. Act 113/1967 remains formal despite never
+being used but supplies no structural dimension. All eight CCP events are
+dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 60 countries and
+4,500 rows, with 1,967 formal and 375 structural events; all 4,425 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+---
+
+## 2026-12-29 — Step 4 continuation: Denmark merged
+
+Completed and independently reviewed DNK, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+DNK has 27 RegimeChange years and four StructuralChange episodes in 1953, 1965,
+1978, and 1988. PS-DNK-01 pairs actual unicameral reconstitution with Greenland's
+new direct national parliamentary representation, not the seat total. PS-DNK-02
+pairs the 1964 ministerial-responsibility regime with recurring parliamentary-party
+support from 1965. PS-DNK-03 uses Rigsrevisionen's 1976 operation and the statutory
+commencement of direct European representation in 1978; requiring the first election
+in 1979 would exceed the effective window. PS-DNK-04 pairs direct party-organization
+finance from 1987 with candidate-selection changes first demonstrated in the 1988
+election, with 1987 retained as the immediate-commencement alternative. Territorial
+home-rule instruments are excluded unless they independently change national rules.
+The sole CCP event, the 1953 Constitution, is accepted, and 26 additional statutory
+years are sourced independently.
+
+The case note contains named official URL sources, a complete formal ledger and CCP
+disposition, systematic non-CCP screening, operative evidence, rejected windows, and
+confidence judgments. Validation confirmed the 75-row spine, sequential IDs, source
+linkage, binary flags, and effective windows. The canonical file now has 61 countries
+and 4,575 rows, with 1,994 formal and 379 structural events; all 4,500 pre-existing
+rows were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-30 — Step 4 continuation: Iceland merged
+
+Resumed the interrupted country agent, independently reviewed ISL, and merged its 75
+validated rows into `data_clean/regime_structural.csv`.
+
+ISL has 36 RegimeChange years and three StructuralChange episodes in 1987, 2003,
+and 2007. PS-ISL-01 dates the 1984 exclusion threshold to its first electoral use in
+1987 and pairs it with the transfer of national audit to Althingi; immediate legal
+effectiveness in 1984 and a possible 1985 endpoint remain review alternatives.
+PS-ISL-02 dates candidate-order choice to the first election under Act 24/2000 and
+pairs it with the 2003 emergency-administration transfer; immediate effectiveness
+in 2000 paired with the 1998 judicial-governance reform is the alternative.
+PS-ISL-03 requires documented recurring party finance and operative committee
+checking. The 1971–1972 assistance window is rejected for insufficient evidence of
+actual recurring payments. The 1995 rights amendment alone is excluded; a separate
+parliamentary-audit amendment qualifies. Seat arithmetic, the unimplemented 2013
+amendment route, and continuation of party finance after 2007 supply no additional
+structural episodes. All seven CCP events are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 62 countries and
+4,650 rows, with 2,030 formal and 382 structural events; all 4,575 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-30 — Step 4 continuation: Finland merged
+
+Resumed the interrupted country agent, independently reviewed FIN, and merged its 75
+validated rows into `data_clean/regime_structural.csv`.
+
+FIN has 46 RegimeChange years and six StructuralChange episodes in 1967, 1975,
+1988, 1992, 1996, and 2000. PS-FIN-01 uses documented 1967 appropriation-based party
+support and 1966 parliamentary questioning; dating party finance only to the general
+1969 statute would defeat the episode. PS-FIN-02 treats the 1973 defection-based
+grant reallocation as a durable party–state rule, not an amount revision, and pairs
+it with member-controlled candidate selection in 1975. PS-FIN-03 uses actual mixed
+direct/elector presidential voting in 1988, with immediate legal effectiveness in
+1987 as the alternative. PS-FIN-04 uses the self-executing 1991 term limit and 1992
+budget/emergency checking, retaining 1994 for an election-operation interpretation.
+PS-FIN-05 depends on accepting direct European representation as a new channel.
+PS-FIN-06 treats constrained executive lawmaking and parliamentary executive
+selection/control as independent 2000 effects; treating them as one relabelled
+transformation defeats the episode. All 36 CCP events are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 63 countries and
+4,725 rows, with 2,076 formal and 388 structural events; all 4,650 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-30 — Step 4 continuation: Malta merged
+
+Completed and independently reviewed MLT, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+MLT has 25 RegimeChange years and seven StructuralChange episodes in 1947, 1959,
+1962, 1987, 1996, 2004, and 2016. The 19 pre-1964 years are missing CCP coverage,
+not non-events, and were researched through colonial legal instruments. The 1964
+Independence Order's revocation of the 1961 order establishes continuity into the
+independent state. PS-MLT-03 retains 1962 because representative and responsible
+internal government both operated then; a full-independence 1964 endpoint is a
+substitute interpretation. PS-MLT-04 depends on treating electoral-foreign-
+interference jurisdiction and the injustice Commission as substantive checking.
+The 1987 and 1996 corrective mandates qualify through operative rules governing
+access to national mandates, not seat arithmetic alone. PS-MLT-07 pairs judicial
+appointment/discipline with registration-based party nomination in 2016, with 2017
+first-election use as an alternative. Party regulation without durable public
+financing supplies no dimension (c). CCP's unsupported 1992 candidate is excluded;
+1991, 1995, and 2014 qualify through separate statutes. All 29 CCP events are
+dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, colonial and non-CCP screening, operative evidence, rejected windows,
+and confidence judgments. Validation confirmed the 75-row spine, sequential IDs,
+source linkage, binary flags, coverage flags, and effective windows. The canonical
+file now has 64 countries and 4,800 rows, with 2,101 formal and 395 structural
+events; all 4,725 pre-existing rows were preserved byte-for-byte. Results remain
+calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-30 — Step 4 continuation: Luxembourg merged
+
+Completed and independently reviewed LUX, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+LUX has 25 RegimeChange years and three StructuralChange episodes in 1946, 1991,
+and 2009. PS-LUX-01 pairs the actual 1945 restoration of direct national
+representation with delegated executive powers demonstrably used in 1946; the 1945
+election orders are not separate formal events. PS-LUX-02 pairs 1989 constitutional
+judicial irremovability with completed expansion of durable parliamentary-group
+support in 1991, retaining 1990 as the alternative endpoint and medium confidence
+because the official history reports the reforms jointly. PS-LUX-03 requires actual
+annual party-organizational payments in 2008 and abolition of royal legislative
+sanction in 2009. A broader reading of the 2006 parliamentary-immunity amendment
+could instead support 2008 and would require removing, rather than supplementing,
+the retained 2009 episode. Campaign reimbursement, seat arithmetic, rights/policy
+alone, technical electoral administration, and the 2014 petition-debate mechanism
+do not create additional structural dimensions. All 22 CCP events are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 65 countries and
+4,875 rows, with 2,126 formal and 398 structural events; all 4,800 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-30 — Step 4 continuation: Netherlands merged
+
+Resumed the interrupted country agent, independently reviewed NLD, and merged its 75
+validated rows into `data_clean/regime_structural.csv`.
+
+NLD has 34 RegimeChange years and four StructuralChange episodes in 1979, 1998,
+2000, and 2019. PS-NLD-01 pairs expanded national audit operating in 1977 with direct
+European representation first used in 1979; statutory commencement supports 1978 as
+the alternative. PS-NLD-02 pairs the emergency framework effective in 1997 with the
+preference-vote rule first applied nationally in 1998. PS-NLD-03 requires actual
+permanent party-organizational grants in 1999 and the new Article 100 advance-
+information duty in 2000; if information-only oversight is insufficient for dimension
+(a), this episode fails and the 2002 reforms are outside the permitted window.
+PS-NLD-04 pairs operative binding intelligence review in 2018 with Caribbean Senate
+electoral colleges first operating in 2019, retaining 2018 legal capacity as the
+alternative. The 1954 Kingdom Charter's national scope, the 1975 recurring subsidy
+extension, and the narrow 1989 party-label registration component are documented
+review judgments. All 17 CCP events are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, non-CCP screening, operative evidence, rejected windows, and confidence
+judgments. Validation confirmed the 75-row spine, sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 66 countries and
+4,950 rows, with 2,160 formal and 402 structural events; all 4,875 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-30 — Step 4 continuation: Paraguay merged
+
+Resumed the interrupted country agent, independently reviewed PRY, required a further
+source review, and merged its revised 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+PRY has 33 RegimeChange years and five StructuralChange episodes in 1948, 1989,
+1991, 1993, and 1997. The initial 1964 PRF-recognition acceptance failed parent
+source review because neither the competent authority's decision nor an official
+or primary legal text was recovered. A targeted follow-up confirmed the limitation;
+1964 was removed, subsequent formal IDs renumbered, and the candidate retained as
+an explicit zero pending archival evidence. PS-PRY-01 requires durable Colorado–
+military capture in 1947 and actual single-party national representation in 1948.
+PS-PRY-03 treats the elected Constituent Assembly's independent operative authority
+as distinct from its representative channel; rejecting that interpretation removes
+the episode. PS-PRY-05 dates permanent party finance to its first full annual cycle
+in 1997, retaining 1996 legal-entitlement and 1998 payment/audit alternatives. The
+1954 citizenship–suffrage link, 1998 electoral-governance allocation, 2003 removal
+of audit jurisdiction, and 2005 parliamentary checking rules remain review-sensitive.
+All four CCP events and all 71 non-event years are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP/non-event
+dispositions, operative evidence, rejected windows, and confidence judgments.
+Validation confirmed the 75-row spine, revised sequential IDs, source linkage,
+binary flags, and effective windows. The canonical file now has 67 countries and
+5,025 rows, with 2,193 formal and 407 structural events; all 4,950 pre-existing rows
+were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-30 — Step 4 continuation: Croatia corrected and merged
+
+Completed HRV, conducted an extended parent review, required corrections, and merged
+its revised 75 validated rows into `data_clean/regime_structural.csv`.
+
+HRV has 45 RegimeChange years and ten StructuralChange episodes in 1946, 1953, 1964,
+1974, 1990, 1992, 1994, 1997, 2000, and 2013. Parent review removed the proposed 2011
+structural episode because fixing the existing diaspora channel at three seats is
+apportionment/seat arithmetic without changed exclusion, representative relationship,
+or party dependence. The note's dimension definitions were aligned with protocol §9,
+including dimension (d) as capacity to control rulers. Parent review also removed the
+1950 formal acceptance: a scholarly account reports individual candidacy in NN
+48/1950, but targeted archival searches recovered no readable official or authoritative
+primary legal text. Subsequent formal and structural IDs were renumbered and all
+references reconciled.
+
+The 47 pre-1992 years are missing CCP coverage, not non-events, and were researched
+through Yugoslav and Croatian instruments. The content-only 1991 event remains a
+documented chronology/content discrepancy. Review judgments include federal versus
+republican scope, the 1971/1972 Sabor Presidency date, the 1986 judicial component,
+1994 finance operation, the 1995–1997 electoral pair, and the 2013 European Parliament
+classification. All six CCP content events are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP
+disposition, uncovered/covered-year reconciliation, operative evidence, rejected
+windows, and confidence judgments. Validation confirmed the 75-row spine, sequential
+IDs, source linkage, binary flags, different dimensions, and effective windows. The
+canonical file now has 68 countries and 5,100 rows, with 2,238 formal and 417
+structural events; all 5,025 pre-existing rows were preserved byte-for-byte. Results
+remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-30 — Step 4 continuation: Norway merged
+
+Completed and independently reviewed NOR, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+NOR has 46 RegimeChange years and four StructuralChange episodes in 1952, 1970,
+1989, and 2006. PS-NOR-01 uses the immediately effective 1952 territorial-representation
+reform and permanent parliamentary questioning from 1950; requiring first-election
+operation in 1953 would fail the permitted window. PS-NOR-02 pairs expanded Ombudsman
+jurisdiction in 1968 with actual recurring party-organizational support from 1970;
+the initial appropriation remains formal zero. PS-NOR-03 depends on treating the new
+Riksvalgstyre as general national electoral authority, paired with the first operative
+directly elected Sameting. PS-NOR-04 pairs legislative-audit replacement effective in
+2004 with the comprehensive statutory party-finance framework and actual payments in
+2006; treating the latter only as persistence of the 1970 mechanism defeats the
+episode. The 1948 primary text corrects Lovdata's article label, and CCP's 1975 event
+is date-corrected to the rule's 1972 adoption. All 32 CCP events and 43 non-event years
+are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP/non-event
+dispositions, operative evidence, rejected windows, and confidence judgments.
+Validation confirmed the 75-row spine, sequential IDs, source linkage, binary flags,
+and effective windows. The canonical file now has 69 countries and 5,175 rows, with
+2,284 formal and 421 structural events; all 5,100 pre-existing rows were preserved
+byte-for-byte. Results remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-30 — Step 4 continuation: Slovakia merged
+
+Completed and independently reviewed SVK, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+SVK has 45 RegimeChange years and eight StructuralChange episodes in 1946, 1948,
+1954, 1971, 1990, 1993, 1999, and 2004. Czechoslovak federal acts enter only when
+they govern the shared state or Slovak institutions; Czech-only and local rules are
+excluded. The 1945–1992 period lacks CCP coverage and was researched directly. The
+content-only 1992 new Constitution, raw `Slovak Republic` label, imputed content,
+and absent chronology counterpart are preserved without forcing agreement. PS-SVK-06
+pairs actual Slovak Constitutional Court operation with durable party finance in the
+1993 budget/payment cycle, retaining 1992 federal-Court/immediate-entitlement as the
+alternative. PS-SVK-07 depends on nationwide PR/exclusion rules as changed territorial
+representation paired with direct presidential electoral control. PS-SVK-08 depends on
+direct European Parliament representation paired with operative EU checking. Later
+party-finance recasting does not create rolling episodes. All 13 chronology amendments,
+14 covered non-events, and the content-only event are dispositioned.
+
+The case note contains named URL sources, a complete formal ledger and CCP/coverage
+reconciliation, operative evidence, rejected windows, and confidence judgments.
+Validation confirmed the 75-row spine, sequential IDs, source linkage, binary flags,
+different dimensions, and effective windows. The canonical file now has 70 countries
+and 5,250 rows, with 2,329 formal and 429 structural events; all 5,175 pre-existing
+rows were preserved byte-for-byte. Results remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-31 — Step 4 continuation: Slovenia merged
+
+Completed and independently reviewed SVN, then merged its 75 validated rows into
+`data_clean/regime_structural.csv`.
+
+SVN has 36 RegimeChange years and nine StructuralChange episodes in 1946, 1953, 1964,
+1974, 1990, 1992, 1995, 2001, and 2004. The continuous republican/sovereign series uses
+Yugoslav federal acts only when they directly bound Slovene institutions. The 47
+pre-1992 years are missing CCP coverage, not non-events. The content-only 1991 event is
+coded in 1991 through the Basic Constitutional Charter, implementation act, Constitution,
+and implementation act; it was not moved to the first chronology year. The 2012 audit and
+Constitutional Court amendments were excluded because their operative provisions concern
+post-office compensation. The 1964 structural-only row marks actual Constitutional Court
+operation under the 1963 legal anchor. Review-sensitive judgments include the narrow 1995
+candidate-name rule, 1969 chamber apportionment as a formal but non-structural change,
+the 1992 selection-operation endpoint, the 1995 finance/Ombudsman pairing, the 2001
+performance-audit expansion, and direct European Parliament selection in 2004.
+
+The case note contains named URL sources, a complete formal ledger, dispositions for all
+eight CCP content events, uncovered/covered-year reconciliation, operative evidence,
+rejected windows, and confidence judgments. Validation confirmed the 75-row spine,
+sequential IDs, source linkage, binary flags, different dimensions, and effective windows.
+The canonical file now has 71 countries and 5,325 rows, with 2,365 formal and 438
+structural events; all 5,250 pre-existing rows were preserved byte-for-byte. Results
+remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-31 — Step 4 continuation: Switzerland merged
+
+Completed and independently reviewed CHE, required a source-register correction, and
+merged its 75 validated rows into `data_clean/regime_structural.csv`.
+
+CHE has 32 RegimeChange years and one StructuralChange episode in 1974. PS-CHE-01 pairs
+rule-based recurring parliamentary-group finance effective in 1972, dimension (c), with
+additional sessions and small-question checking effective in 1974, dimension (a). Its
+window is two years and confidence is medium-high; official histories establish annual
+payments and operation, but no itemized 1972 appropriation ledger was recovered. The
+medium-confidence formal judgments are civil defence in 1959, independent and parliamentary
+intelligence oversight in 2015, and parliamentary disclosure/document-access reforms in
+2018. The 1974 standing-order replacement has an explicit routine-consolidation alternative
+that would defeat the structural episode.
+
+All 67 unique CCP event years are dispositioned. Content-only 2007, 2008, and 2018 are
+positive through separate official statutes, while content-only 2016 remains zero.
+Chronology-only 2019 is positive through the Treaty Competence Act. The 2011
+chronology/content ID mismatch and reused `evntid 10175` in 2018/2019 are preserved.
+Parent review corrected reversed CCP chronology/content source paths before merge. The
+case note contains named URL sources, a complete formal ledger and non-event screen,
+operative evidence, rejected windows, confidence judgments, and alternatives. Validation
+confirmed the 75-row spine, sequential IDs, source linkage, binary flags, flag/ID agreement,
+and the structural window. The canonical file now has 72 countries and 5,400 rows, with
+2,397 formal and 439 structural events; all 5,325 pre-existing rows were preserved
+byte-for-byte. Results remain calibration pending user review.
+
+
+
+
+---
+
+## 2026-12-31 — Step 4 continuation: Sweden merged and country sweep completed
+
+Completed and independently reviewed SWE, required two corrections, and merged its 75
+validated rows into `data_clean/regime_structural.csv`. This completes the 73-country
+annual sweep.
+
+SWE has 41 RegimeChange years and six StructuralChange episodes in 1966, 1971, 1975,
+1995, 1998, and 2011. PS-SWE-01 is medium confidence because recurring party support began
+through an appropriation in 1965 with actual payments in 1966, rather than through the
+later 1972 general statute. The other episodes are medium-high. Alternative endpoints are
+1976 for first government-formation use under the 1975 order and 1997 for immediate
+commencement of personal preference voting; requiring first use of the lowered personal-vote
+threshold in 2014 would fail the permitted structural window. The 1995 episode depends on
+treating direct European Parliament representation as an independent representative channel.
+
+All 44 CCP events and 31 non-events are dispositioned. Swedish constitutional dating uses
+the final of two required parliamentary decisions, with separate official statutes allowed
+to qualify in pending or non-event years. Parent review corrected the 1995 structural flag
+to agree with PS-SWE-04 and corrected reversed CCP chronology/content source paths before
+merge. The case note contains named URL sources, a complete formal ledger and non-event
+screen, operative evidence, rejected windows, confidence judgments, alternatives, and source
+limitations. Validation confirmed the 75-row spine, sequential IDs, source linkage, binary
+flags, flag/ID agreement, and structural windows. The canonical file now has all 73 panel
+countries and 5,475 rows, with 2,438 formal and 445 structural events; all 5,400
+pre-existing rows were preserved byte-for-byte. Results remain calibration pending user
+review.
+
+
+
+
+---
+
+## 2026-12-31 — Step 4 final 73-country audit
+
+The final audit matched `data_clean/regime_structural.csv` exactly to the 73-ISO3 roster in
+`data_clean/countries.csv` and to 73 sourced country case notes. Mexico's note remains
+`case_notes/MEX_Step4_example.md`; the other notes use `case_notes/ISO_Step4.md`.
+
+Validation confirmed 5,475 unique country-years, with every country covering the ordered
+1945–2019 spine; binary indicators; exact flag/ID agreement; sequential and globally unique
+formal and structural IDs; and blank IDs on corresponding zero rows. The final totals are
+2,438 RegimeChange events and 445 StructuralChange episodes. Every country note contains
+named URL sources, screening/rejection reasoning, and confidence or calibration text, and
+every canonical structural ID appears in its country note. Individual country reviews also
+checked formal-ledger source linkage, CCP dispositions, effective structural dimensions,
+window lengths, and alternatives.
+
+The audit identified 38 medium-confidence structural episodes for user review, in addition
+to episodes carrying medium-high confidence or explicit coding-failure alternatives. Numeric
+alternative principal years and endpoint-failure interpretations remain documented in the
+relevant episode sections. Argentina and Brazil's stale staging references were corrected.
+Twelve remaining staging CSVs were compared row-for-row with the canonical data and removed
+after exact matches were confirmed. The SVN, CHE, and SWE staging files and candidate packs
+were removed after their merges, leaving `.step4_work/` empty. No temporary staging
+references remain in the Step 4 notes. Results remain calibration pending user review.

@@ -1,8 +1,7 @@
 # Argentina Step 4 — RegimeChange and StructuralChange, 1945–2019
 
 **Status: calibration pending user review; canonical rows merged 2026-12-15.**
-The annual rows are in `data_clean/regime_structural.csv`; the reviewed staging copy
-is retained at `.step4_work/ARG.csv`. No economic outcome,
+The reviewed annual rows are in `data_clean/regime_structural.csv`. No economic outcome,
 V-Dem, Polity, or CHISOLS classification was used. Elections and alternation are
 used only to establish that changed institutions actually operated.
 
@@ -718,7 +717,7 @@ two years.
 
 ## 7. Annual-file construction and interpretation
 
-`.step4_work/ARG.csv` contains exactly 75 rows, 1945–2019 inclusive:
+The ARG rows in `data_clean/regime_structural.csv` contain exactly 75 rows, 1945–2019 inclusive:
 
 - `regime_change = 1` for RC-ARG-01 through RC-ARG-48, otherwise 0;
 - `structural_change = 1` only in the 14 principal years;

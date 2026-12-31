@@ -1,8 +1,7 @@
 # Brazil Step 4 — RegimeChange and StructuralChange, 1945–2019
 
 **Status: calibration pending user review; canonical rows merged 2026-12-15.**
-The annual rows are in `data_clean/regime_structural.csv`; the reviewed staging copy
-is retained at `.step4_work/BRA.csv`. `StructuralChange` is the episode-level label for the panel's
+The reviewed annual rows are in `data_clean/regime_structural.csv`. `StructuralChange` is the episode-level label for the panel's
 `power_structure` variable. No economic outcome, V-Dem, Polity, or CHISOLS evidence
 was used. Elections and alternation corroborate operation only where expressly
 stated; they do not independently supply a structural dimension.
@@ -663,7 +662,7 @@ than two years.
 
 ## 7. Annual-file construction and interpretation
 
-`.step4_work/BRA.csv` contains exactly 75 rows, 1945–2019 inclusive, with the required
+The BRA rows in `data_clean/regime_structural.csv` contain exactly 75 rows, 1945–2019 inclusive, with the required
 six-column schema:
 
 - `regime_change = 1` for RC-BRA-01 through RC-BRA-51, otherwise 0;

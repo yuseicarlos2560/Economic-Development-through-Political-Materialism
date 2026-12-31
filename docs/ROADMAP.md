@@ -68,8 +68,9 @@ Progress is logged step by step in `docs/PHASE2_LOG.md` (outcomes) and
   user review. BOL and CHL were subsequently audited and merged, followed by COL,
   PER, GRC, HUN, PRT, IRL, EST, LVA, LTU, BLR, UKR, MDA, UZB, TKM, KAZ, KGZ, TJK,
   KOR, ARM, AZE, GEO, JPN, MNG, PRK, BGR, ROU, CRI, DOM, ECU, SLV, GTM, HTI, GUY,
-  HND, JAM, PAN, NIC, SUR, and TTO, bringing the canonical file to 54 countries and
-  4,050 rows.
+  HND, JAM, PAN, NIC, SUR, TTO, URY, ALB, AUT, BEL, CYP, CZE, DNK, ISL, FIN, MLT,
+  LUX, NLD, PRY, HRV, NOR, SVK, SVN, CHE, and SWE, completing all 73 panel countries and
+  5,475 canonical rows.
 - **Why:** β₄, β₅ (draft2.tex:214); resolves the Venezuela crux determinately (CP §4).
 - **Depends on:** step 2 (CCP) + case-document reading.
 

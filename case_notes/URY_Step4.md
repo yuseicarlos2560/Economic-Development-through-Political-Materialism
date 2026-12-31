@@ -1,7 +1,7 @@
 # Uruguay Step 4 — RegimeChange and StructuralChange, 1945–2019
 
-**Status: calibration-pending-user-review.** The staged annual file is
-`.step4_work/URY.csv`; canonical data were not edited. No economic outcome,
+**Status: calibration pending user review.** The validated annual rows are merged
+into `data_clean/regime_structural.csv`, the canonical panel. No economic outcome,
 V-Dem, Polity, or CHISOLS evidence was used. Elections and alternation corroborate
 operation only where expressly stated; they do not independently supply a dimension.
 
@@ -520,8 +520,8 @@ of an earlier change.
 
 ## 7. Annual-file construction and interpretation
 
-`.step4_work/URY.csv` has exactly 75 ordered rows from 1945 through 2019 and the
-six required columns:
+The URY rows in `data_clean/regime_structural.csv` have exactly 75 ordered rows
+from 1945 through 2019 and the six required columns:
 
 - `regime_change = 1` for RC-URY-01 through RC-URY-31, otherwise 0;
 - `structural_change = 1` only in the eight principal years;

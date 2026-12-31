@@ -55,7 +55,7 @@ All paths below are relative to the repository root. Row counts describe the cur
 | `data_clean/acceleration_episodes.csv` | 69 | Mechanically screened acceleration episodes in 54 countries |
 | `data_clean/turnover.csv` | 5,475 | Leader turnover and irregular-exit indicators |
 | `data_clean/coalition.csv` | 5,475 | Executive-party/coalition-change indicator, principally 1975–2019 |
-| `data_clean/regime_structural.csv` | 4,050 | Calibration country-year RegimeChange and StructuralChange coding for 54 countries, with sourced case notes and user review pending |
+| `data_clean/regime_structural.csv` | 5,475 | Calibration country-year RegimeChange and StructuralChange coding for all 73 panel countries, with sourced case notes and user review pending |
 | `data_clean/episodes.csv` | 73 | Curated realignments: 46 entries, 25 severances, and 2 severance threats |
 | `data_clean/realignment_candidates.csv` | 128 | Outcome-blind mechanical candidates subsequently accepted or rejected in case notes |
 | `data_clean/sphere_roster_screen.csv` | 5,034 | Screening roster of country-year-sphere memberships from formal signals |
